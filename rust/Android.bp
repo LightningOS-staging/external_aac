@@ -29,14 +29,12 @@ rust_ffi_static {
         "com.android.media.swcodec",
     ],
     min_sdk_version: "29",
-    export_include_dirs: [
-        "ffi/include/",
-    ],
 }
 
 rust_ffi_static {
     name: "libaac_ffi",
     crate_name: "aac_ffi",
+    edition: "2021",
 
     vendor_available: true,
     clippy_lints: "android",
@@ -56,4 +54,7 @@ rust_ffi_static {
         "com.android.media.swcodec",
     ],
     min_sdk_version: "29",
+    export_include_dirs: [
+        "ffi/include/",
+    ],
 }
